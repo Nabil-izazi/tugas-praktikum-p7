@@ -1,0 +1,335 @@
+.latihan-page {
+  min-height: 100vh;
+  padding: 64px 24px 80px;
+  background:
+    radial-gradient(ellipse at 9% 0%, rgba(116, 144, 255, 0.13), transparent 34rem),
+    #f4f6fb;
+}
+
+.latihan-content {
+  width: min(100%, 820px);
+  margin: 0 auto;
+}
+
+.page-header {
+  margin-bottom: 32px;
+}
+
+.eyebrow,
+.section-kicker,
+.data-label {
+  margin: 0;
+  color: #74819a;
+  font-size: 0.7rem;
+  font-weight: 750;
+  letter-spacing: 0.12em;
+}
+
+.eyebrow {
+  margin-bottom: 12px;
+  color: #566fe3;
+}
+
+.page-header h1 {
+  margin: 0;
+  color: #17243b;
+  font-size: clamp(2.4rem, 7vw, 3.6rem);
+  font-weight: 800;
+  letter-spacing: -0.065em;
+  line-height: 1.05;
+}
+
+.page-header h1 span {
+  color: #6579e8;
+}
+
+.page-description {
+  margin: 14px 0 0;
+  color: #718099;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.lesson-card {
+  margin-top: 20px;
+  padding: 28px;
+  border: 1px solid #e8ebf3;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.94);
+  box-shadow: 0 12px 35px rgba(37, 51, 82, 0.055);
+}
+
+.section-heading {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 24px;
+}
+
+.section-number {
+  display: grid;
+  width: 42px;
+  height: 42px;
+  flex: 0 0 auto;
+  place-items: center;
+  border-radius: 13px;
+  background: #eef0ff;
+  color: #5e70dc;
+  font-size: 0.8rem;
+  font-weight: 800;
+}
+
+.section-kicker {
+  margin-bottom: 4px;
+  font-size: 0.62rem;
+}
+
+.section-heading h2 {
+  margin: 0;
+  color: #202c42;
+  font-size: 1.08rem;
+  font-weight: 750;
+  letter-spacing: -0.025em;
+}
+
+.course-summary {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 17px;
+  border-radius: 15px;
+  background: #f7f8ff;
+}
+
+.course-icon {
+  display: grid;
+  width: 42px;
+  height: 42px;
+  place-items: center;
+  border-radius: 12px;
+  background: #e7eaff;
+  color: #5d70de;
+  font-size: 1.1rem;
+  font-weight: 800;
+}
+
+.course-name {
+  margin: 5px 0 0;
+  color: #27344a;
+  font-size: 0.95rem;
+  font-weight: 700;
+}
+
+.credit-badge {
+  margin-left: auto;
+  padding: 7px 11px;
+  border: 1px solid #e4e7f2;
+  border-radius: 9px;
+  background: #fff;
+  color: #66738b;
+  font-size: 0.75rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.data-label {
+  font-size: 0.62rem;
+}
+
+.grade-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 14px;
+}
+
+.grade-item {
+  padding: 16px;
+  border: 1px solid #edf0f5;
+  border-radius: 14px;
+}
+
+.grade-value {
+  margin: 8px 0 0;
+  color: #25334b;
+  font-size: 1.55rem;
+  font-weight: 800;
+  letter-spacing: -0.04em;
+}
+
+.average-item {
+  border-color: #e2e7ff;
+  background: #f8f9ff;
+}
+
+.average-item .grade-value {
+  color: #5d70de;
+}
+
+.grade-value span {
+  margin-left: 4px;
+  color: #929bb0;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0;
+}
+
+.result-banner {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0;
+  padding: 14px 16px;
+  border-radius: 12px;
+  font-size: 0.9rem;
+}
+
+.passed {
+  background: #effaf4;
+  color: #287c50;
+}
+
+.failed {
+  background: #fff1f0;
+  color: #bd4b4b;
+}
+
+.result-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: currentColor;
+}
+
+.achievement {
+  margin: 14px 0 0;
+  color: #775fc2;
+  font-size: 0.85rem;
+  font-weight: 650;
+}
+
+.achievement span {
+  margin-right: 4px;
+}
+
+.students-card .section-heading {
+  margin-bottom: 18px;
+}
+
+.student-count {
+  margin-left: auto;
+  padding: 7px 10px;
+  border-radius: 20px;
+  background: #f2f4f8;
+  color: #78849a;
+  font-size: 0.7rem;
+  font-weight: 650;
+  white-space: nowrap;
+}
+
+.table-scroll {
+  overflow-x: auto;
+}
+
+.students-card table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.students-card th {
+  padding: 12px 14px;
+  border-bottom: 1px solid #edf0f5;
+  color: #8994a8;
+  font-size: 0.65rem;
+  font-weight: 750;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.students-card td {
+  padding: 14px;
+  border-bottom: 1px solid #f0f2f6;
+  color: #647189;
+  font-size: 0.83rem;
+}
+
+.students-card tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.student-number {
+  color: #9aa4b6 !important;
+  font-size: 0.75rem !important;
+}
+
+.student-name {
+  color: #29364c !important;
+  font-weight: 650;
+}
+
+.score-chip,
+.status-chip {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 42px;
+  padding: 6px 9px;
+  border-radius: 8px;
+  font-size: 0.73rem;
+  font-weight: 750;
+}
+
+.score-passing {
+  background: #f0f4ff;
+  color: #5c70d7;
+}
+
+.score-failing {
+  background: #fff1f0;
+  color: #c45e58;
+}
+
+.status-chip {
+  min-width: 88px;
+  border-radius: 20px;
+  font-size: 0.68rem;
+}
+
+.status-passing {
+  background: #effaf4;
+  color: #32845a;
+}
+
+.status-failing {
+  background: #fff1f0;
+  color: #c45e58;
+}
+
+@media (max-width: 600px) {
+  .latihan-page {
+    padding: 40px 16px 56px;
+  }
+
+  .lesson-card {
+    padding: 21px 17px;
+    border-radius: 16px;
+  }
+
+  .grade-grid {
+    gap: 8px;
+  }
+
+  .grade-item {
+    padding: 13px 10px;
+  }
+
+  .grade-value {
+    font-size: 1.3rem;
+  }
+
+  .students-card th,
+  .students-card td {
+    padding: 12px 9px;
+  }
+}

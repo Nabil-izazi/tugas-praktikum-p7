@@ -1,0 +1,134 @@
+.project-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.project-item {
+  padding: 26px 0;
+  border-top: 1px solid var(--rule);
+}
+
+.project-item:first-child {
+  padding-top: 0;
+  border-top: 0;
+}
+
+.project-item:last-child {
+  padding-bottom: 0;
+}
+
+.project-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 6px 14px;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--faint);
+}
+
+.project-number {
+  color: var(--ink);
+}
+
+.project-featured {
+  margin-left: auto;
+  color: var(--accent);
+}
+
+.project-title {
+  margin: 10px 0 0;
+  font-family: var(--font-serif);
+  font-size: clamp(1.5rem, 4vw, 1.85rem);
+  font-weight: 400;
+  line-height: 1.15;
+}
+
+.project-title a {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 10px;
+  text-decoration: none;
+  transition: color 0.18s ease, transform 0.18s ease;
+}
+
+.project-arrow {
+  font-family: var(--font-sans);
+  font-size: 0.9rem;
+  color: var(--faint);
+  transition: color 0.18s ease;
+}
+
+.project-title a:hover {
+  color: var(--accent);
+  transform: translateX(4px);
+}
+
+.project-title a:hover .project-arrow {
+  color: var(--accent);
+}
+
+.project-desc {
+  max-width: 58ch;
+  margin: 10px 0 0;
+  color: var(--muted);
+}
+
+.project-foot {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 10px 16px;
+  margin-top: 16px;
+}
+
+.project-tags {
+  display: flex;
+  flex-wrap: wrap;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  color: var(--ink);
+}
+
+.project-tags li + li::before {
+  content: "/";
+  margin: 0 8px;
+  color: var(--rule);
+}
+
+.project-status {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--faint);
+}
+
+.project-status::before {
+  content: "○ ";
+}
+
+.project-status.is-done {
+  color: var(--ink);
+}
+
+.project-status.is-done::before {
+  content: "● ";
+  color: var(--accent);
+}
+
+.project-status.is-ongoing {
+  color: var(--ink);
+}
+
+.project-status.is-ongoing::before {
+  content: "◐ ";
+  color: var(--accent);
+}

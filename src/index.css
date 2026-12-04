@@ -1,0 +1,110 @@
+:root {
+  --bg: #f4f1ea;
+  --surface: #ece7dc;
+  --ink: #181715;
+  --muted: #5c5952;
+  --faint: #8a857b;
+  --rule: #d8d2c5;
+  --accent: #c84b31;
+
+  --font-serif: "Instrument Serif", Georgia, "Times New Roman", serif;
+  --font-sans: "DM Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Consolas, monospace;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: var(--accent);
+  color: var(--bg);
+}
+
+a {
+  color: inherit;
+}
+
+a:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+#root {
+  width: min(100%, 780px);
+  margin: 0 auto;
+  padding: 48px 24px 80px;
+}
+
+/* Pola section 2 kolom yang dipakai About & Projects */
+.sheet-section {
+  display: grid;
+  grid-template-columns: 160px 1fr;
+  gap: 32px;
+  padding: 44px 0;
+  border-bottom: 1px solid var(--rule);
+}
+
+.sheet-rail {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--faint);
+}
+
+.sheet-rail__index {
+  display: block;
+  color: var(--accent);
+}
+
+.sheet-rail__label {
+  display: block;
+  margin-top: 4px;
+  color: var(--ink);
+}
+
+.sheet-rail__note {
+  display: block;
+  margin-top: 14px;
+}
+
+@media (max-width: 640px) {
+  #root {
+    padding: 28px 18px 56px;
+  }
+
+  .sheet-section {
+    grid-template-columns: 1fr;
+    gap: 18px;
+    padding: 36px 0;
+  }
+
+  .sheet-rail {
+    display: flex;
+    gap: 10px;
+    align-items: baseline;
+  }
+
+  .sheet-rail__label,
+  .sheet-rail__note {
+    margin-top: 0;
+  }
+
+  .sheet-rail__note {
+    margin-left: auto;
+  }
+}
